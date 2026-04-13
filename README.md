@@ -38,13 +38,18 @@ Dart
 **Cloud & Backend**
 
 Amazon Web Services (AWS)
+
 Python
+
 DynamoDB
+
 
 **Tools**
 
 VS Code
+
 Git
+
 Android Studio
 
 ---
@@ -52,6 +57,7 @@ Android Studio
 ## 📫 Let's Connect
 
 LinkedIn: www.linkedin.com/in/mary-nnipaa-meteku-1b93941ab
+
 Email:mmeteku@mtu.edu
 
 ---
