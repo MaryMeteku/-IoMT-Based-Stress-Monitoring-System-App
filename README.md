@@ -17,13 +17,20 @@ A full-stack mobile health application that monitors daily stress levels by inte
 - ☁️ Stores biometric data to AWS DynamoDB
 - 😌 Daily stress self-evaluation with a 1–10 slider
 
+
 **Tech Stack:**
 
+
 Flutter
+
 Dart
+
 AWS Lambda
+
 DynamoDB
+
 API Gateway
+
 Python
 
 ---
@@ -34,6 +41,7 @@ Python
 
 Flutter
 Dart
+
 
 **Cloud & Backend**
 
