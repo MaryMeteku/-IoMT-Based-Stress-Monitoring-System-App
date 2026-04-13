@@ -39,11 +39,14 @@ Python
 
 **Mobile & Frontend**
 
+
 Flutter
+
 Dart
 
 
 **Cloud & Backend**
+
 
 Amazon Web Services (AWS)
 
@@ -53,6 +56,7 @@ DynamoDB
 
 
 **Tools**
+
 
 VS Code
 
